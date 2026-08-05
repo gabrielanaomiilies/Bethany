@@ -1,0 +1,1 @@
+În GitHub încarcă index.html și folderele css + js. Rulează setup-supabase.sql în Supabase SQL Editor. Apoi Ctrl+F5.
